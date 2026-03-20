@@ -4,6 +4,8 @@
 
 This documentation is organized into modular sections for easy navigation. Each section contains detailed information about a specific aspect of the GigShield platform. Click on any section below to explore detailed information.
 
+Youtube Video Link: https://youtu.be/UyZ5Tteb_NE?si=yAa8bUBrkKLeOoG7
+
 ## Table of Contents
 
 1. [Project Overview](./readme-documents/01-project-overview/README.md)
